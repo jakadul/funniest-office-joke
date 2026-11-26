@@ -1,10 +1,10 @@
 """Entry for make.fun bounty: u-kevin-the-funniest-office-joke-judged-head-to-head-3dc3233c.
 
-Writes one line (1-200 characters) to /output/entry.txt. The TEXT constant is the entry.
+Writes one office joke line (1-200 characters) to /output/entry.txt.
 """
 import os
 
-TEXT = "The printer only jams when the document is due. It is not broken. It is punctual."
+TEXT = "\"Let's take it offline\" is how two people who will never speak again say goodbye professionally."
 
 
 def write_entry(text, limit):
